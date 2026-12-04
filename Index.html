@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MultiCraft Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="portal">
+    <div class="logo">⛏ MULTICRAFT</div>
+    <p class="subtitle">SERVER ACCESS PORTAL</p>
+
+    <div class="block-icon">🌲</div>
+
+    <h1>Подключение к серверу</h1>
+    <p class="description">
+      Введи тестовые данные своего игрового сервера
+    </p>
+
+    <form id="serverForm">
+      <label>Ник владельца</label>
+      <input id="nickname" type="text"
+        placeholder="Steve123" required>
+
+      <label>Инвайт-код сервера</label>
+      <input id="invite" type="text"
+        placeholder="MC-123456" required>
+
+      <label>Тестовый пароль</label>
+      <input id="password" type="password"
+        placeholder="Только вымышленный пароль"
+        autocomplete="off" required>
+
+      <button type="submit">ПОДКЛЮЧИТЬСЯ</button>
+    </form>
+
+    <div id="result"></div>
+
+    <p class="footer">MULTICRAFT © 2026</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
